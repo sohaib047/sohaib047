@@ -1,6 +1,33 @@
 # 💫 About Me:
-I am a computer scientist, worked as Full Stack MEAN Stack Developer.<br>I have worked on seven software products and several projects in my experience. I also worked in python like web scraping.<br>I can work with various technology and software solutions and deal with databases. A valuable team member who is willing to<br>diagnose problems and develop solutions.
+Whether you need a new app built from scratch, an existing one fixed, or a few new features added, I'd be happy to help 🙂
 
+🛠️ What I can do for you
+
+🎨 Front-end – responsive, mobile-friendly apps in Angular and TypeScript, with clean HTML5 and CSS3, built from your Figma designs or from scratch
+⚙️ Back-end – secure REST APIs and server logic in Node.js/Express.js, Java with Spring Boot, or C# and .NET, with user roles and JWT authentication 🔐
+🗄️ Databases – MongoDB, MySQL and PostgreSQL, designed properly from the start so your data stays organised and easy to work with
+🚀 DevOps – Docker and Kubernetes for consistent environments, CI/CD pipelines for automated testing and deployments, and hosting on AWS or Azure ☁️
+⚡ Real-time features – live chat, notifications and updates with Socketio
+🐞 Bug fixing & optimisation – tracking down stubborn bugs and speeding up slow apps
+
+💼 Some of the things I've built
+
+• A user management and access-control library used across 15+ company products
+• A virtual hospital system connecting patients, doctors and admins (Angular + Nodejs)
+• Bug fixes and performance improvements on a healthcare product used by the NHS 🏥
+• A serverless backend with an Angular front-end for a scalable product
+• A team management and customer support system
+• An e-learning platform with Angular pages and Nodejs APIs 📚
+• A real-time chat app (Nodejs, Expressjs, Socketio) 💬
+• A movie rental app with user roles, CRUD and JWT authentication 🎬
+
+🤝 How I work
+
+Clear communication, honest timelines and tidy, well-structured code that's easy to hand over or build on. I'm comfortable with Agile workflows, Git, GitHub and Jira, and I'm just as happy joining your team as working on my own.
+
+I'm based in the UK, so if you're in the UK or Europe our working hours line up nicely
+
+Got an idea or a project you're stuck on? Drop me a message with a quick overview and I'll come back to you with my thoughts and how I'd tackle it 🚀
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sohaib-ali-software-engineer/) 
